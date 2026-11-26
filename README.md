@@ -1,6 +1,6 @@
 # Depop Scraper API
 
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=depop-scraper-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=depop-scraper&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs’ [Depop Scraper](https://oxylabs.io/products/scraper-api/ecommerce/depop?utm_source=github&utm_medium=repositories&utm_campaign=product) is a data gathering solution allowing you to extract real-time information from an Depop website effortlessly. This brief guide explains how an Depop Scraper works and provides code examples to understand better how you can use it hassle-free.
+Oxylabs’ [Depop Scraper](https://oxylabs.io/products/scraper-api/ecommerce/depop?utm_source=github&utm_medium=referral&utm_content=depop-scraper&groupid=877) is a data gathering solution allowing you to extract real-time information from an Depop website effortlessly. This brief guide explains how an Depop Scraper works and provides code examples to understand better how you can use it hassle-free.
 
 ### How it works
 
