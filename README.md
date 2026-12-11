@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs’ [Depop Scraper](https://oxylabs.io/products/scraper-api/ecommerce/depop?utm_source=github&utm_medium=referral&utm_content=depop-scraper&groupid=877) is a data gathering solution allowing you to extract real-time information from Depop effortlessly. This brief guide explains how the Depop Scraper works and provides code examples to understand better how you can use it hassle-free.
+Oxylabs’ [Depop Scraper](https://oxylabs.io/products/web-api/scrape/ecommerce/depop?utm_source=github&utm_medium=referral&utm_content=depop-scraper&groupid=877) is a data gathering solution allowing you to extract real-time information from Depop effortlessly. This brief guide explains how the Depop Scraper works and provides code examples to understand better how you can use it hassle-free.
 
 - [What is the Depop Scraper?](#what-is-the-depop-scraper)
 - [How it works](#how-it-works)
